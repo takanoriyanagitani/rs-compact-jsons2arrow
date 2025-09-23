@@ -1,0 +1,7 @@
+[package]
+name = "compact-jsons2arrow"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies.rs-compact-jsons2arrow]
+path = "../.."
